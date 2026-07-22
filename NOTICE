@@ -1,0 +1,13 @@
+brain-os
+Copyright 2026 the brain-os authors
+
+This product builds on conventions of, and remains data-format compatible
+with, the following third-party projects. No third-party source code is
+included in this repository at this time. If code is adopted in the future,
+its origin, license and scope will be recorded here (see ADR-004 policy:
+provenance is tracked from the first adopted snippet, never reconstructed).
+
+- obsidian-second-brain (MIT) - https://github.com/eugeniughelbur/obsidian-second-brain
+  Consumed as an external, unmodified plugin (pinned release). Vault schema
+  conventions (frontmatter fields, bi-temporal timelines, folder map) are
+  followed as a compatible superset.
